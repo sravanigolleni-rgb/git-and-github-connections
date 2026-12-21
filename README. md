@@ -1,0 +1,12 @@
+# Git and Git connection
+## project descrption
+this project demonstrates the connection between a local Git repository and a remote Github repository
+
+## Tools Used
+-Git
+-Github
+-visual studio code
+
+## objective 
+To learn git repository initialization, commit , push,pullm,https and SSH 
+authentication
